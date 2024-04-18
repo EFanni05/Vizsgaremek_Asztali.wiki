@@ -7,7 +7,7 @@ ez a class constructor-ja, beállítja a base uri és az alapértelmezett dolgok
 > string baseAddress - API base URL-je
 
 ***
-# Users kapcsolódó methods 
+# Users kapcsolódó methods
 ***
 
 ## `public void Login(string email, string password)`
@@ -61,4 +61,13 @@ minden felhasználó frissítés
 
 > UpdateUserResponse update - frisitendő adatok, ebből lesz a body
 
+***
+## `public IList<UsersResponse>? SearchUser(string searchString)`
+
+szöveg szerint user keresés
+
+> string searchString - keresendő szöveg
+
+***
+# Recipe kapcsolódó methods
 ***
