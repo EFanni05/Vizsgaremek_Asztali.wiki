@@ -118,3 +118,36 @@ ratings kilistázása
 > int id - rating id-ja
 
 ***
+## `public RatingResponse? UpdateRating(RatingUpdateResponse update)`
+
+rating adatainak módosítása
+
+ > RatingUpdateResponse update- frisitendő adatok, ebből lesz a body
+
+***
+## `public RatingResponse? DeleteRating(int id)`
+
+1 rating kitörlése 
+
+> int id - rating id-ja
+
+***
+# Allergens kapcsolódó methods
+***
+## `public string? GetAllergensForRecipe(int id)`
+
+recept allergens kérdezi le
+
+> int id - recept id-ja
+
+***
+# Private methods
+***
+## `private void EnsureAuthenticated()`
+
+be van jelentkezve a felhasználó ellenőrző, első alkalommal hozzá teszi a bearer token a default request header
+
+***
+## `private bool IsAuthenticated()`
+
+token ellenőrző
