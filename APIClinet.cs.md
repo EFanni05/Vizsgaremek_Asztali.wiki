@@ -71,3 +71,50 @@ szöveg szerint user keresés
 ***
 # Recipe kapcsolódó methods
 ***
+## `public IList<RecipesResponse>? SearchUser(int id)`
+
+user id szerinti recept keresés
+
+> int id - user id-ja
+
+***
+## ` public IList<RecipesResponse>? GetAllRecipes()`
+
+minden recept kilistázása
+
+***
+## `public RecipesResponse? SearchRecipe(int id)`
+
+1 recept adatainak megkerése
+
+> int id - recept id-ja
+
+***
+## `public RecipesResponse? UpdateRecipe(UpdateRecipes update)`
+
+recept attained modósítása
+
+> UpdateRecipes update - frisitendő adatok, ebből lesz a body
+
+***
+## `public RecipesResponse? DeleteRecipe(int id)`
+
+recept kitörlése
+
+> int id - recept id-ja
+
+***
+# Ratings kapcsolódó methods
+***
+## `public IList<RatingResponse>? GetAllRating()`
+
+ratings kilistázása
+
+***
+## `public RatingResponse? GetRating(int id)`
+
+1 rating mekeresése
+
+> int id - rating id-ja
+
+***
