@@ -1,0 +1,1 @@
+## Ez a vizsgaremek-hez tartozó dokumentáció, csak nem egyértelmű dolgoknak, mindig érdemes megnézni a source is
