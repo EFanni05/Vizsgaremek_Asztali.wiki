@@ -1,4 +1,4 @@
-Ey osztály felelős a API kapcsolat teremtéshez, minden ami használ az alkalmazás itt található
+Ez az osztály felelős az API kapcsolat teremtéséhez, minden amit használ az alkalmazás itt található
 ***
 ## `public APIClient(string baseAddress)`
 
@@ -26,17 +26,17 @@ kijelentkeztető method
 ***
 ## `public MeResponse? Me()`
 
-a bejelnkezett user adat lekérdezése _profil_
+a bejelentkezett user adat lekérdezése _profil_
 
 ***
 ## `public IList<UsersResponse>? GetAllUsers()`
 
-minden felhsználót adja vissza kivéve a bejenkezettet
+minden felhsználót vissza ad kivéve a bejenkezettet usert
 
 ***
 ## `public UsersResponse? GetUser(int id)`
 
-egy user add vissza
+egy usert add vissza
 
 > int id - user id-ja
 
@@ -57,7 +57,7 @@ saját profil módosítása
 ***
 ## `public UsersResponse? UpdateAdminUser(UpdateUserResponse update)`
 
-minden felhasználó frissítés
+megadott felhasználó frissítése
 
 > UpdateUserResponse update - frisitendő adatok, ebből lesz a body
 
@@ -85,14 +85,14 @@ minden recept kilistázása
 ***
 ## `public RecipesResponse? SearchRecipe(int id)`
 
-1 recept adatainak megkerése
+1 recept adatainak megjelenítése
 
 > int id - recept id-ja
 
 ***
 ## `public RecipesResponse? UpdateRecipe(UpdateRecipes update)`
 
-recept attained modósítása
+recept adatainak módosítása
 
 > UpdateRecipes update - frisitendő adatok, ebből lesz a body
 
@@ -113,7 +113,7 @@ ratings kilistázása
 ***
 ## `public RatingResponse? GetRating(int id)`
 
-1 rating mekeresése
+1 rating megkeresése
 
 > int id - rating id-ja
 
@@ -127,7 +127,7 @@ rating adatainak módosítása
 ***
 ## `public RatingResponse? DeleteRating(int id)`
 
-1 rating kitörlése 
+1 rating kitőrlése 
 
 > int id - rating id-ja
 
@@ -136,7 +136,7 @@ rating adatainak módosítása
 ***
 ## `public string? GetAllergensForRecipe(int id)`
 
-recept allergens kérdezi le
+recipe allergens kérdezi le
 
 > int id - recept id-ja
 
@@ -145,7 +145,7 @@ recept allergens kérdezi le
 ***
 ## `private void EnsureAuthenticated()`
 
-be van jelentkezve a felhasználó ellenőrző, első alkalommal hozzá teszi a bearer token a default request header
+autentikáció ellenőrző, első alkalommal hozzá teszi a bearer token a default request header
 
 ***
 ## `private bool IsAuthenticated()`
